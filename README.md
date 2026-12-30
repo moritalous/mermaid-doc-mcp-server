@@ -1,5 +1,7 @@
 # Mermaid Doc MCP Server
 
+> **⚠️ This project is no longer maintained.** The repository is archived and will not receive further updates. The bundled Mermaid documentation dates from April 2025. For the latest syntax, see the [official Mermaid documentation](https://mermaid.js.org/).
+
 Mermaid Doc MCP Server is a server for generating Mermaid documents.
 
 ## Features
